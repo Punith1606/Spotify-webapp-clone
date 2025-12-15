@@ -1,0 +1,396 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.left {
+    width: 30vw;
+    padding: 10px;
+}
+
+.right {
+    position: relative;
+    width: 70vw;
+    margin: 16px 0px;
+    /* padding: 5px; */
+    border-radius: 5px;
+}
+
+.home {
+    padding: 10px;
+}
+
+.home ul li {
+    list-style: none;
+    width: 15px;
+    display: flex;
+    gap: 15px;
+    padding-top: 10px;
+    font-weight: bold;
+
+}
+
+.heading {
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    padding-top: 10px;
+    padding: 23px 14px;
+    font-weight: bold;
+    align-items: center;
+}
+
+.heading h2 {
+    font-size: 14px;
+}
+
+.heading img {
+    width: 25px;
+}
+
+.library {
+    min-height: 80vh;
+    position: relative;
+}
+
+.footer {
+    display: flex;
+    font-size: 11px;
+    color: grey;
+    gap: 13px;
+    position: absolute;
+    bottom: 0;
+    padding: 10px 0;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(32 28 28 / 47%);
+}
+
+.header>* {
+    padding: 7px;
+}
+
+button.sign {
+    background-color: rgb(32 28 28 / 0%);
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+button.sign:hover {
+    font-size: 15px;
+    /* background-color: rgba(128, 128, 128, 0.483);
+    padding: 2px;
+    border-radius: 10px; */
+}
+
+button.log {
+    background-color: white;
+    border-radius: 45px;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    /* font-weight: bolder; */
+    width: 62px;
+}
+
+button.log:hover {
+    font-weight: bolder;
+}
+
+.hamburger {
+    display: none;
+}
+
+.hamburgercontainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.close {
+    display: none;
+}
+
+.spotifyplaylist {
+    padding: 16px;
+}
+
+.cardcontainer {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px;
+    max-height: 70vh;
+    overflow-y: auto;
+
+
+}
+
+.cardcontainer .card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    background-color: rgba(4 48 23 / 24%);
+    border-radius: 12px;
+    flex-direction: column;
+    padding: 15px 5px;
+    margin: 10px;
+    position: relative;
+    transition: all o.9s;
+}
+.card:hover{
+    background-color: rgb(42, 42, 42);
+    cursor: pointer;
+}
+
+.card img {
+    border-radius: 12px;
+    width: 200px;
+}
+
+.card h2 {
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+.card button {
+    margin: -4px;
+}
+
+button.play img {
+    width: 45px;
+    height: 45px;
+    background: green;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 35px;
+    bottom: 86px;
+    border: none;
+    opacity: 0;
+    transition: all 1s ease-in-out;
+}
+
+.card:hover :first-child {
+    opacity: 3;
+    right: 41px;
+    /* top: 150px; */
+}
+
+.playbar {
+    position: fixed;
+    bottom: 30px;
+    font-weight: bolder;
+    background-color: #6c6a6a;
+    width: 65vw;
+    padding: 18px;
+    margin-left: 6px;
+    border-radius: 15px;
+    height: 60px;
+
+}
+
+.playbutton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.songlist {
+    height: 544px;
+    overflow: auto;
+    margin-bottom: 44px;
+}
+
+.songlist ul {
+    padding: 0 9px;
+}
+
+.songlist ul li {
+    list-style-type: decimal;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 2px;
+    cursor: pointer;
+    border: 2px solid white;
+    margin: 5px;
+    border-radius: 3px;
+}
+
+.info {
+    font-size: 13px;
+}
+
+.playnow {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 148px;
+    gap: 5px;
+}
+
+.seakbar {
+    height: 2px;
+    width: 96%;
+    /* margin-left: -13px; */
+    border: 2px solid white;
+    background-color: white;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0;
+    margin: 6px;
+    cursor: pointer;
+}
+
+.circle {
+    width: 13px;
+    height: 13px;
+    left: 0px;
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 20px;
+    position: relative;
+    top: 60px;
+    cursor: pointer;
+    transition: left 0.5s;
+}
+
+.abovebar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.playbutton img {
+    cursor: pointer;
+}
+
+.songinfo,
+.songtime {
+    font-size: 12px;
+    padding: 0px 12px;
+}
+
+.songinfo {
+    width: 160px;
+}
+.saperate{
+    display:flex;
+    align-items: center;
+    justify-content:space-evenly;
+}
+.volume{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:12px
+}
+
+@media (max-width: 1200px) {
+    .left {
+        /* position: absolute; */
+        left: -130%;
+        transition: all .3s;
+        z-index: 1;
+        width: 349px;;
+        background-color: black;
+        padding: 0;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+    }
+    .cardcontainer {
+    justify-content: center;
+    margin: 0;
+    max-height: 60vh;
+    }
+
+    .right {
+        margin: 0px;
+        width: 100%;
+
+    }
+    .card{
+        width: 90vw !important;
+        max-width: none !important;
+    }
+    button.play img{
+        width: 45px;
+        height: 45px;
+        background: green;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        right: 103px;
+        bottom: 73px;
+        border: none;
+        opacity: 0;
+        transition: all 1s ease-in-out;
+    }
+    .card:hover :first-child{
+    opacity: 3;
+    right: 98px;
+    bottom: 75px;
+}
+    .circle{
+        top: 168px;
+    }
+    .songinfo{
+        width: max-content;
+        font-size: 22px;
+    }
+
+    .playbar {
+        position: fixed;
+        width: 89%;
+        height: 168px;
+    }
+    .seakbar{
+        width: 88vw;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .close {
+        display: block;
+        position: absolute;
+        right: 12px;
+        top: 14px;
+    }
+    .abovebar{
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    .saperate {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
